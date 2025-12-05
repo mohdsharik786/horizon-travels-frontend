@@ -1,0 +1,28 @@
+/* Custom styles for professional look and feel */
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f7f9fb;
+}
+.hero-bg {
+  background-image: url("https://placehold.co/1920x800/223b5d/ffffff/png?text=Breathtaking+Mountain+View");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+.hero-bg::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.45); /* Dark overlay */
+}
+.card-shadow {
+  box-shadow: 0 10px 25px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+/* Smooth scrolling for navigation */
+html {
+  scroll-behavior: smooth;
+}
